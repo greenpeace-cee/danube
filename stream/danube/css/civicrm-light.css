@@ -43,6 +43,16 @@ ul#civicrm-menu li[data-name="danube__flag"] > a:hover {
 body #crm-container > .breadcrumb {
     display: none !important;
 }
+
+/*
+    use style, because css variables now in current version of civi doesn't work
+    --crm-expand-body-bg: var(--crm-form-block-background);
+    TODO: remove when css variables will work
+*/
+.crm-accordion-wrapper > .crm-accordion-body {
+    background: var(--crm-form-block-background) !important;
+}
+
 /*   End General   */
 
 /* Copied from: civicrm-core/ext/riverlea/streams/thames/_main.css: */
