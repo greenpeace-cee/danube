@@ -1,0 +1,50 @@
+/* Contact summary: bold labels, normal values (Thames does it the other way round). */
+.crm-container div.crm-summary-row div.crm-label {
+  font-weight: var(--crm-input-label-weight) !important;
+  color: var(--crm-input-label-color);
+}
+
+.crm-container div.crm-summary-row div.crm-label + div {
+  font-weight: normal;
+}
+
+/* Contact tabs: pointer cursor, and a focus ring only for keyboard navigation. */
+.crm-container #mainTabContainer ul.ui-tabs-nav a {
+  cursor: pointer;
+}
+
+.crm-container #mainTabContainer ul.ui-tabs-nav a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Keep DataTables inside their wrapper, which would otherwise scroll horizontally. */
+table.dataTable {
+  box-sizing: border-box;
+}
+
+body #crm-container > .breadcrumb {
+  display: none !important;
+}
+
+/* Flag in the menu bar. */
+ul#civicrm-menu li[data-name="danube__flag"] > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+ul#civicrm-menu li[data-name="danube__flag"] > a:hover {
+  background: transparent;
+}
+
+.danube__flag {
+  display: block;
+}
+
+.danube__flag.danube__flag_austria {
+  background: linear-gradient(#c8102e 0 33.3%, #fff 0 66.6%, #c8102e 0);
+  height: 20px;
+  width: 30px;
+}
