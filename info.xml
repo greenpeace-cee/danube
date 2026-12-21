@@ -17,12 +17,21 @@
     <url desc="Support">https://github.com/greenpeace-cee/danube/issues</url>
     <url desc="Licensing">https://www.gnu.org/licenses/agpl-3.0.html</url>
   </urls>
-  <releaseDate>2025-02-04</releaseDate>
-  <version>1.0.0-alpha.1</version>
+  <releaseDate>2026-12-21</releaseDate>
+  <version>1.0.0-alpha.2</version>
   <develStage>alpha</develStage>
   <compatibility>
-    <ver>5.81</ver>
+    <ver>6.21</ver>
   </compatibility>
+  <php_compatibility>
+    <ver>8.5</ver>
+  </php_compatibility>
+  <smarty_compatibility>
+    <ver>5</ver>
+  </smarty_compatibility>
+  <requires>
+    <ext>riverlea</ext>
+  </requires>
   <comments></comments>
   <classloader>
     <psr0 prefix="CRM_" path="."/>
