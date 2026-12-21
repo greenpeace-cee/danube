@@ -38,5 +38,4 @@ function danube_civicrm_navigationMenu(&$menu) {
         'url' => '#',
         'weight' => 2,
     ]);
-    _danube_civix_navigationMenu($menu);
 }
