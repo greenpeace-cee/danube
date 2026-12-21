@@ -21,12 +21,10 @@ function danube_civicrm_enable(): void {
   _danube_civix_civicrm_enable();
 }
 
-function danube_civicrm_navigationMenu(&$menu) {
-    _danube_civix_insert_navigation_menu($menu, NULL, [
-        'label' => '',
-        'icon' => 'danube__flag danube__flag_austria',
-        'name' => 'danube__flag',
-        'url' => '#',
-        'weight' => 2,
-    ]);
+function danube_civicrm_navigationMenu(&$menu): void {
+  \Civi\Danube\Marker::alterMenu($menu);
+}
+
+function danube_civicrm_alterBundle(CRM_Core_Resources_Bundle $bundle): void {
+  \Civi\Danube\Marker::alterBundle($bundle);
 }
